@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-broadcast",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "Schedule social posts with Broadcast (Bluesky, X, LinkedIn, Facebook, Instagram, Threads, YouTube, Mastodon, TikTok) and react when they are published, fail or wait for approval.",
 	"license": "MIT",
 	"homepage": "https://broadcastsocial.app",
